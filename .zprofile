@@ -1,7 +1,4 @@
-[ -r /etc/profile.d/ginit.sh ] && . /etc/profile.d/ginit.sh
-[ -r /etc/profile.d/ginit.sh ] && . /etc/profile.d/ginit.sh
-[ -r /etc/profile.d/ginit.sh ] && . /etc/profile.d/ginit.sh
-[ -r /etc/profile.d/ginit.sh ] && . /etc/profile.d/ginit.sh
+~ > cat .zprofile
 if [[ "$(tty)" == "/dev/tty1" ]]; then
     export XDG_CURRENT_DESKTOP=ghostwm
     export XDG_SESSION_TYPE=x11
