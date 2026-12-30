@@ -1,8 +1,5 @@
 7zip
 android-tools
-android-udev
-archiso
-arduino-cli
 aria2
 base
 base-devel
@@ -15,17 +12,14 @@ cjson
 clang
 cmake
 cmark
-cmatrix
 curl
 dbus
 dhcpcd
 dpkg
-dunst
 edk2-ovmf
 efibootmgr
 extra-cmake-modules
 fastfetch
-fd
 flatbuffers
 freetds
 gamemode
@@ -122,8 +116,6 @@ wget
 wireguard-tools
 wireplumber
 xclip
-xdg-desktop-portal-termfilechooser-git
-xdg-desktop-portal-termfilechooser-git-debug
 xdg-utils
 xorg-server
 xorg-xinit
