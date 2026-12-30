@@ -102,7 +102,6 @@ seatd
 slop
 smartmontools
 sof-firmware
-st
 sudo
 tomlplusplus
 ttf-nerd-fonts-symbols
