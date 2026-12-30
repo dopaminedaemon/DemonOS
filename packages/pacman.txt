@@ -119,8 +119,6 @@ xdg-utils
 xorg-server
 xorg-xinit
 xorg-xwayland
-yay-bin
-yay-bin-debug
 zip
 zram-generator
 zsh
